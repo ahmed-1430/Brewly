@@ -6,4 +6,5 @@ export const photographs = [
   { src: '/images/coffee-beans.jpg', alt: 'Roasted coffee beans spilling from a cream ceramic cup', title: 'Before the first sip', credit: 'Provided image', category: 'Character' },
   { src: '/images/pour.webp', alt: 'A barista pouring milk into coffee', title: 'The art of the small things', credit: 'Di Bella Coffee', category: 'Craft' },
   { src: coffeePhoto, alt: 'Espresso in a dark ceramic cup on a wooden surface', title: 'The first quiet sip', credit: 'Jordan Merrick', category: 'Coffee' },
+  { src: '/images/coffee-crafts.jpg', alt: 'A barista carefully pouring latte art into a black cup', title: 'The rhythm of the craft', credit: 'Provided image', category: 'Craft' },
 ];
