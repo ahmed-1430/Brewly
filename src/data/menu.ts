@@ -16,4 +16,5 @@ type MenuItem = {
 // Sample offerings with product-specific stock photography, not Brewly product claims.
 export const menu = [
   { name: 'Flat White', category: 'Signature', notes: 'Espresso / steamed milk / microfoam', description: 'Espresso softened with steamed milk and a fine layer of microfoam, finished with latte art.', image: '/images/menu/flat-white.webp', imageAlt: 'Flat white with latte art in a ceramic cup on a wooden table', imagePosition: '50% 62%', photographer: 'Dicky Agustian', source: 'https://www.pexels.com/photo/flat-white-coffee-next-to-laptop-on-wooden-table-34187295/' },
+  { name: 'Iced Caramel Latte', category: 'Signature', notes: 'Iced / caramel drizzle / whipped cream', description: 'An iced milk coffee topped with whipped cream and caramel drizzle for a sweeter coffee moment.', image: '/images/menu/iced-caramel-latte.webp', imageAlt: 'Iced caramel latte topped with whipped cream and caramel drizzle', imagePosition: '50% 85%', photographer: 'vii wolves', source: 'https://www.pexels.com/photo/photograph-of-a-drink-with-caramel-11234324/' },
 ] satisfies MenuItem[];
