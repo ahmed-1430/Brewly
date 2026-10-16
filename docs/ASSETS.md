@@ -10,3 +10,7 @@ Photos illustrate a mood, not verified Brewly premises/products. Unsplash Licens
 | pastries.webp | Olia Gozha | https://unsplash.com/photos/seven-croissant-on-gray-metal-tray-FHEH2jQgLVk | 828 × 550 | 18430 |
 
 URLs came from real source pages. Optimized images were exported from the running browser into public/images. All page references now use local Next Image paths. Sharp verified dimensions/byte sizes. Assets were inspected in-browser or directly. Craft/pastry files can appear softer in large lightboxes; they are not high-resolution originals.
+
+Official logo: user-supplied Brewly Logo.jpg, 1024 × 1024, 553348 bytes. Canonical copy: public/brand/brewly-logo.jpg. Original bytes are unchanged. Header/footer preserve mark proportions and crop only empty margins with CSS. The source upload remains alongside it.
+
+Signature cup illustrations are original CSS artwork, not final-product photographs. Typography uses system fonts; no external font files are redistributed.
