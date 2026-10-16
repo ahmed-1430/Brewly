@@ -14,3 +14,12 @@ URLs came from real source pages. Optimized images were exported from the runnin
 Official logo: user-supplied Brewly Logo.jpg, 1024 × 1024, 553348 bytes. Canonical copy: public/brand/brewly-logo.jpg. Original bytes are unchanged. Header/footer preserve mark proportions and crop only empty margins with CSS. The source upload remains alongside it.
 
 Signature cup illustrations are original CSS artwork, not final-product photographs. Typography uses system fonts; no external font files are redistributed.
+
+## Recovery additions
+
+| Local file | Photographer | Source | Dimensions | Bytes |
+| --- | --- | --- | --- | --- |
+| beans.webp | Hal Gatewood | https://unsplash.com/photos/brown-coffee-beans-ylrLIn8DpyQ | 828 x 552 | 94158 |
+| pour.webp | Di Bella Coffee | https://unsplash.com/photos/person-holding-cup-making-latte-art-D7pt_LQWLpE | 828 x 1242 | 29868 |
+
+Both source pages identify Unsplash licensing. Files were visually inspected and exported from observed browser assets. Pour imagery uses a lower hands-and-cup CSS crop to exclude an unrelated apron logo; source bytes and credit remain intact. The homepage collection now uses photography rather than CSS cup illustrations. No custom font was acquired; installed Bodoni/Didot/Georgia fallbacks are used without external requests.
