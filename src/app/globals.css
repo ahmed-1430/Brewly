@@ -11,4 +11,6 @@
 /* Keep supporting copy readable on both ivory and parchment. */
 :root{--muted:#73604e;--accent:#94643e}.muted{color:#91816f}.menu-item small,.mobile-dialog small{color:var(--muted)}input::placeholder,textarea::placeholder{color:var(--muted)}.gallery-feature>span{background:#21150fe6;padding:12px 15px;text-shadow:none}.art-number{color:var(--ink)}.art-1 .art-number{color:var(--paper)}
 .official-logo{display:block;width:76px;height:76px;object-fit:contain}.site-header:has(.official-logo){min-height:106px}.mobile-dialog-heading:has(.official-logo){margin-bottom:25px}
-@media(max-width:767px){.hero h1{font-size:clamp(52px,11.4vw,86px)}}
+@media(max-width:767px){.hero h1{font-size:clamp(52px,11.4vw,86px)}}
+/* Crop only the logo artwork's empty margins, preserving the original file and mark proportions. */
+.official-logo{width:160px;height:76px;object-fit:cover}.site-footer .official-logo{width:160px;height:90px}
