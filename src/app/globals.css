@@ -13,4 +13,5 @@
 .official-logo{display:block;width:76px;height:76px;object-fit:contain}.site-header:has(.official-logo){min-height:106px}.mobile-dialog-heading:has(.official-logo){margin-bottom:25px}
 @media(max-width:767px){.hero h1{font-size:clamp(52px,11.4vw,86px)}}
 /* Crop only the logo artwork's empty margins, preserving the original file and mark proportions. */
-.official-logo{width:160px;height:76px;object-fit:cover}.site-footer .official-logo{width:160px;height:90px}
+.official-logo{width:160px;height:76px;object-fit:cover}.site-footer .official-logo{width:160px;height:90px}
+.lightbox-loading{position:absolute;inset:45% 20px auto;text-align:center;max-width:none;font-size:12px;color:var(--paper)}
