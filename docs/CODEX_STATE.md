@@ -1,0 +1,13 @@
+# Brewly implementation status
+
+Phase: Creative recovery implemented; final production build acceptance blocked by Windows filesystem permissions.
+
+Completed: Rebuilt cinematic homepage with GSAP opening choreography, masked typography, four desktop pinned ritual chapters, natural mobile/reduced-motion layouts, photographic Motion carousel, parallax atmosphere and closing invitation. Redesigned Menu as a photographic index, Gallery as a six-frame exhibition, About as an editorial story and Contact as correspondence. Added route entry motion with cleanup, readable ritual transcript and six local licensed photographs. Preserved original logo, accessible navigation, filtering, lightbox and honest contact API.
+
+Verified: Typecheck and lint passed; 21/21 contact tests passed. Recovery browser matrix covered all five routes at 1440/768/390 with one H1 and no detected document/heading overflow. Visually reviewed desktop/tablet/mobile homepage and page compositions. Exercised carousel, pastry filtering, six-frame lightbox and close control, route cleanup (one home pin; zero after leaving), mobile Escape/focus restoration. Fixed scrubbed chapter text overlap and lightbox crop containment. Historical console CSS errors were fixed; current pages render.
+
+Limits: Latest production build failed EPERM creating .next-production/server/app/about; an earlier pre-recovery Webpack build passed, which does not validate this redesign. Shell HTTP is denied EACCES; browser testing works. Font acquisition failed, so typography intentionally uses installed Bodoni/Didot/Georgia fallbacks. Forced reduced motion, physical touch, no-JS, Lighthouse and axe were not runtime measured.
+
+Next: Run npm run build in an unrestricted user terminal or CI. Complete measured accessibility/performance and device acceptance before release. Confirm business facts/menu, domain and email delivery credentials; configure durable deployment rate limiting.
+
+Git: Writes are blocked in this session. User instructed continuing without Git. No commits created; 150 meaningful local commits remains unmet. No history rewrite, remote or push.
