@@ -22,3 +22,12 @@ for (const [name, input] of [
   ['unlisted subject', { ...valid, subject: 'fake' }], ['blank message', { ...valid, message: '   ' }],
   ['long message', { ...valid, message: 'x'.repeat(3001) }], ['honeypot', { ...valid, website: 'https://spam.invalid' }],
 ]) test(`validator rejects ${name}`, () => assert.ok(validateContact(input).error));
+
+const request = (body, headers = { 'Content-Type': 'application/json' }) => new Request('https://brewly.invalid/api/contact', { method: 'POST', body, headers });
+test('JSON request is read', async () => assert.deepEqual((await readContactJson(request(JSON.stringify(valid)))).data, valid));
+test('invalid JSON is rejected', async () => assert.equal((await readContactJson(request('{'))).status, 400));
+test('non-JSON body is rejected', async () => assert.equal((await readContactJson(request('hello', { 'Content-Type': 'text/plain' }))).status, 415));
+test('oversized declared body is rejected', async () => assert.equal((await readContactJson(request('{}', { 'Content-Type': 'application/json', 'Content-Length': '17000' }))).status, 413));
+test('oversized actual body is rejected without Content-Length', async () => assert.equal((await readContactJson(request('x'.repeat(16001)))).status, 413));
+test('byte limit includes multibyte characters', async () => assert.equal((await readContactJson(request(JSON.stringify('é'.repeat(8100))))).status, 413));
+test('malformed UTF-8 is rejected', async () => assert.equal((await readContactJson(request(new Uint8Array([0xc3, 0x28])))).status, 400));
