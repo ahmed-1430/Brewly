@@ -32,4 +32,6 @@
 /* Use the lower hands-and-cup detail; the source apron carries unrelated branding. */
 .home-experience img[src*="pour.webp"],.editorial-page img[src*="pour.webp"]{height:180%!important;top:-80%!important;bottom:auto!important;object-fit:cover!important;object-position:center bottom!important}
 /* Keep art-directed crops inside the viewer and its close control unobstructed. */
-.lightbox-image{overflow:hidden}.lightbox-close{z-index:3}
+.lightbox-image{overflow:hidden}.lightbox-close{z-index:3}
+
+@media(max-width:767px){.story-opening h1 .mask-line:last-child{font-size:.9em}}
