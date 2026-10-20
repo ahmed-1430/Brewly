@@ -60,3 +60,4 @@
 .brand-art .official-logo,.cinematic-header .brand-art .official-logo,.site-footer .brand-art .official-logo{inset:0;width:100%;height:100%;object-fit:contain}
 .cinematic-header .brand-art .official-logo,.site-footer .brand-art .official-logo{filter:brightness(0) saturate(100%) invert(93%) sepia(12%) saturate(360%) hue-rotate(348deg) brightness(102%) contrast(92%)}
 .mobile-dialog .brand-art .official-logo{filter:none}
+@media(max-width:767px){.brand .brand-art{width:134px;height:48px}}
