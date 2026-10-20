@@ -44,3 +44,10 @@
 .brand .brand-art{display:block;position:relative;width:154px;height:52px;margin:0;overflow:hidden;background:#f8f3e7}
 .brand-art .official-logo,.cinematic-header .brand-art .official-logo,.site-footer .brand-art .official-logo{position:absolute;width:188px;height:188px;max-width:none;left:-17px;top:-68px;object-fit:contain}
 .brand .brand-descriptor{font:7px/1.4 var(--sans);letter-spacing:.22em;margin:7px 0 0;color:inherit}
+.desktop-nav{gap:6px;align-items:center;justify-self:center}
+.desktop-nav a{font-size:12px;padding:12px 17px;border-radius:30px;transition:background .25s,color .25s;white-space:nowrap}
+.desktop-nav a:after{display:none}.desktop-nav a:hover{background:#3520140a}.desktop-nav a[aria-current=page]{background:#35201410}
+.cinematic-header .desktop-nav a:hover,.cinematic-header .desktop-nav a[aria-current=page]{background:#f3ecdf15}
+.site-header .header-cta{justify-self:end;display:flex;align-items:center;gap:22px;border:1px solid #35201440;border-radius:2px;padding:13px 19px;font-size:11px;white-space:nowrap;transition:background .25s}
+.cinematic-header .header-cta{border-color:#f3ecdf55}.header-cta:hover{background:#3520140a}.cinematic-header .header-cta:hover{background:#f3ecdf12}.header-cta svg{transition:transform .25s}.header-cta:hover svg{transform:translate(2px,-2px)}
+.mobile-toggle{align-items:center;gap:12px;color:inherit;min-height:44px;min-width:44px}.mobile-toggle span{font-size:10px;letter-spacing:.08em;text-transform:uppercase}
