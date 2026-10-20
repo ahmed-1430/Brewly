@@ -56,3 +56,4 @@
 @media(max-width:767px){.site-header,.site-header.cinematic-header{grid-template-columns:1fr auto;height:94px;min-height:94px;padding:0 24px;gap:20px}.site-header .desktop-nav,.site-header .header-cta{display:none}.site-header .mobile-toggle{display:flex;justify-self:end;padding:10px 0 10px 12px}.brand .brand-art{width:132px;height:45px}.brand-art .official-logo,.cinematic-header .brand-art .official-logo{width:162px;height:162px;left:-15px;top:-59px}.brand .brand-descriptor{font-size:6px;letter-spacing:.2em;margin-top:6px}}
 @media(prefers-reduced-motion:reduce){.desktop-nav a,.header-cta,.header-cta svg{transition:none}}
 /* Transparent refined wordmark adapts to cream and dark surfaces. */
+.brand .brand-art{background:transparent;width:160px;height:58px}
