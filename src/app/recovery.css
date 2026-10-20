@@ -30,4 +30,6 @@
 .bean-crop img{transform:none;object-position:center}.pour-crop img{object-position:center}
 .ritual-transcript{background:var(--roast);color:var(--cream);border-top:1px solid #ffffff25;padding:30px 7vw}.ritual-transcript summary{cursor:pointer;font-size:11px;display:flex;gap:30px;align-items:center;width:fit-content}.ritual-transcript>div{display:grid;grid-template-columns:1fr 1fr;gap:45px 8vw;padding:50px 0 30px}.ritual-transcript h3{font-size:42px;margin:20px 0;line-height:1.05}.ritual-transcript article>p:last-child{font-size:12px;color:#d0bfaa;line-height:1.9}.ritual-stage:not(.is-scroll-story)+.ritual-transcript{display:none}.journal-page .frame-4{width:85%;margin-left:8%}.journal-page .frame-5{padding-top:140px}@media(max-width:767px){.journal-page .frame-4{width:100%;margin-left:0}.journal-page .frame-5{padding-top:0}}
 /* Use the lower hands-and-cup detail; the source apron carries unrelated branding. */
-.home-experience img[src*="pour.webp"],.editorial-page img[src*="pour.webp"]{height:180%!important;top:-80%!important;bottom:auto!important;object-fit:cover!important;object-position:center bottom!important}
+.home-experience img[src*="pour.webp"],.editorial-page img[src*="pour.webp"]{height:180%!important;top:-80%!important;bottom:auto!important;object-fit:cover!important;object-position:center bottom!important}
+/* Keep art-directed crops inside the viewer and its close control unobstructed. */
+.lightbox-image{overflow:hidden}.lightbox-close{z-index:3}
