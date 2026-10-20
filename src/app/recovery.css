@@ -62,3 +62,5 @@
 .mobile-dialog .brand-art .official-logo{filter:none}
 @media(max-width:767px){.brand .brand-art{width:134px;height:48px}}
 /* Compact navigation without the secondary brand line. */
+.site-header,.site-header.cinematic-header{height:84px;min-height:84px}
+@media(max-width:767px){.site-header,.site-header.cinematic-header{height:76px;min-height:76px}}
