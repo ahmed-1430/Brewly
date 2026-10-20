@@ -10,4 +10,8 @@ Limits: Latest production build failed EPERM creating .next-production/server/ap
 
 Next: Run npm run build in an unrestricted user terminal or CI. Complete measured accessibility/performance and device acceptance before release. Confirm business facts/menu, domain and email delivery credentials; configure durable deployment rate limiting.
 
-Git: Writes are blocked in this session. User instructed continuing without Git. No commits created; 150 meaningful local commits remains unmet. No history rewrite, remote or push.
+Git: Writes are blocked in this session. User instructed continuing without Git. No commits created; 150 meaningful local commits remains unmet. No history rewrite, remote or push.
+
+## Logo and navigation refinement
+
+Replaced the displayed JPEG plaque with a generated transparent refinement of the supplied wordmark, preserving its bean/cup details. Original files remain available. Added matching SVG/32px PNG favicon and 180px Apple icon through metadata. Rebalanced header columns, increased link hit areas, added active pills, refined CTA and mobile menu spacing. Desktop 1440px and mobile 390px inspected; no document overflow. Mobile dialog opens/closes; Escape exercised. Typecheck/lint passed and recovery CSS parsed. Git and production-build blockers above remain unchanged.
