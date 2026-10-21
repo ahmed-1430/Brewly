@@ -106,4 +106,7 @@
 .catalogue-reading-line{display:block;position:absolute;left:-76px;top:46px;width:34px;height:1px;background:#94643e}
 .catalogue-study-caption{border-bottom:0;padding-bottom:8px}.catalogue-study-caption p{font-style:italic;font-size:38px}.catalogue-study-caption small{color:#90765e;letter-spacing:.17em;font-size:7px}
 @media(max-width:767px){.catalogue-item,.catalogue-item[data-active=true]{grid-template-columns:30px minmax(0,1fr);gap:18px}.catalogue-item .catalogue-number{font-size:21px}.catalogue-reading-line{left:-48px;top:36px;width:23px}.catalogue-study-caption p{font-size:27px}}
-@media(prefers-reduced-motion:reduce){.catalogue-item h2,.catalogue-item .catalogue-number{transition:none}}
+@media(prefers-reduced-motion:reduce){.catalogue-item h2,.catalogue-item .catalogue-number{transition:none}}
+
+/* Quiet brass linework sits behind the menu's reading surfaces. */
+.catalogue-page{position:relative;isolation:isolate}.catalogue-page>section{position:relative;z-index:1}
