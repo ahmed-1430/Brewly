@@ -98,3 +98,9 @@
 
 /* Editorial selection: ink, scale and a moving rule rather than a card. */
 .catalogue-item,.catalogue-item[data-active=true]{background:transparent;border-left:0;padding-left:0;padding-right:0;border-top-color:#35201430;grid-template-columns:54px minmax(0,1fr);gap:22px}
+.catalogue-item>div{position:relative;min-width:0}
+.catalogue-item h2{display:block;color:#8a7968;transition:color .45s;line-height:1.06}
+.catalogue-item[data-active=true] h2{color:var(--roast)}
+.catalogue-item .catalogue-number{font:italic 27px/1 var(--display);color:#ae9b86;padding-top:3px;transition:color .45s,transform .45s;transform-origin:left top}
+.catalogue-item[data-active=true] .catalogue-number{color:#94643e;transform:scale(1.25)}
+.catalogue-reading-line{display:block;position:absolute;left:-76px;top:46px;width:34px;height:1px;background:#94643e}
