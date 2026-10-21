@@ -68,3 +68,4 @@
 /* A spring-following brass halo supplements the precise native pointer. */
 .motion-cursor{position:fixed;left:0;top:0;width:0;height:0;pointer-events:none;z-index:90;mix-blend-mode:difference}
 .motion-cursor-ring{position:absolute;display:block;width:24px;height:24px;left:-12px;top:-12px;border:1px solid #e6c79e;border-radius:50%;background:#e6c79e0d;pointer-events:none;will-change:transform,opacity}
+@media(hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.motion-cursor{display:none}}
