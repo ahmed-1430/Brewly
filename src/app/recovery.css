@@ -68,4 +68,9 @@
 /* A spring-following brass halo supplements the precise native pointer. */
 .motion-cursor{position:fixed;left:0;top:0;width:0;height:0;pointer-events:none;z-index:90;mix-blend-mode:difference}
 .motion-cursor-ring{position:absolute;display:block;width:24px;height:24px;left:-12px;top:-12px;border:1px solid #e6c79e;border-radius:50%;background:#e6c79e0d;pointer-events:none;will-change:transform,opacity}
-@media(hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.motion-cursor{display:none}}
+@media(hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.motion-cursor{display:none}}
+
+/* Reserve real layout space for the editorial photograph and its caption. */
+.different-scene{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);column-gap:7vw;row-gap:64px;align-items:center}
+.different-scene>.scene-index{grid-column:1/-1;margin-bottom:0}
+.different-title{grid-column:1;font-size:clamp(64px,7.3vw,126px);max-width:100%;min-width:0}
