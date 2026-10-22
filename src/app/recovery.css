@@ -129,4 +129,7 @@
 .page-ornaments-contact .page-ornament-primary{width:550px;right:-210px;top:70px;transform:rotate(-12deg)}.page-ornaments-contact .page-ornament-secondary{width:400px;left:-270px;bottom:100px;animation-delay:-9s}
 @keyframes page-linework-drift{from{translate:0 0;rotate:-2deg}to{translate:0 12px;rotate:2deg}}
 @media(max-width:767px){.page-ornaments svg{opacity:.045}.page-ornaments-gallery .page-ornament-primary{width:310px;right:-200px;top:100px}.page-ornaments-gallery .page-ornament-secondary{width:280px;left:-220px;top:1250px}.page-ornaments-story .page-ornament-primary{width:200px;right:-135px;top:1250px}.page-ornaments-story .page-ornament-secondary{width:300px;left:-230px;top:2800px}.page-ornaments-contact .page-ornament-primary{width:350px;right:-230px;top:120px}.page-ornaments-contact .page-ornament-secondary{width:260px;left:-210px;bottom:70px}}
-@media(prefers-reduced-motion:reduce){.page-ornaments svg{animation:none}}
+@media(prefers-reduced-motion:reduce){.page-ornaments svg{animation:none}}
+
+/* A quiet return to the opening, available after the first screen. */
+.back-to-top{position:fixed;right:max(28px,env(safe-area-inset-right));bottom:max(28px,env(safe-area-inset-bottom));z-index:45;display:grid;place-items:center;width:52px;height:52px;border:1px solid #b69b7580;border-radius:50%;background:#24170f;color:#f3ecdf;box-shadow:0 5px 20px #24170f18;transition:background .25s,border-color .25s}
