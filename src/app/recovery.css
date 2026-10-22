@@ -110,3 +110,7 @@
 
 /* Quiet brass linework sits behind the menu's reading surfaces. */
 .catalogue-page{position:relative;isolation:isolate}.catalogue-page>section{position:relative;z-index:1}
+.menu-ornaments{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:#987347;contain:paint}
+.menu-botanical{position:absolute;right:-70px;top:680px;width:260px;height:auto;opacity:.065;transform-origin:bottom center;animation:menu-branch-breathe 24s ease-in-out infinite alternate}
+.menu-coffee-ring{position:absolute;left:-220px;top:110px;width:540px;height:540px;opacity:.055;animation:menu-ring-drift 32s ease-in-out infinite alternate}
+.menu-ornament-note{position:absolute;right:20px;top:1330px;writing-mode:vertical-rl;font:7px/1 var(--sans);letter-spacing:.24em;color:#987347;opacity:.45}
