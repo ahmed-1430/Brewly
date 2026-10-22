@@ -126,3 +126,4 @@
 .page-ornaments svg{position:absolute;opacity:.06;animation:page-linework-drift 30s ease-in-out infinite alternate}
 .page-ornaments-gallery .page-ornament-primary{width:480px;right:-150px;top:60px}.page-ornaments-gallery .page-ornament-secondary{width:420px;left:-240px;top:1250px;animation-delay:-12s}
 .page-ornaments-story .page-ornament-primary{width:270px;right:-110px;top:1040px}.page-ornaments-story .page-ornament-secondary{width:440px;left:-260px;top:2400px;animation-delay:-17s}
+.page-ornaments-contact .page-ornament-primary{width:550px;right:-210px;top:70px;transform:rotate(-12deg)}.page-ornaments-contact .page-ornament-secondary{width:400px;left:-270px;bottom:100px;animation-delay:-9s}
