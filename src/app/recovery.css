@@ -114,3 +114,7 @@
 .menu-botanical{position:absolute;right:-70px;top:680px;width:260px;height:auto;opacity:.065;transform-origin:bottom center;animation:menu-branch-breathe 24s ease-in-out infinite alternate}
 .menu-coffee-ring{position:absolute;left:-220px;top:110px;width:540px;height:540px;opacity:.055;animation:menu-ring-drift 32s ease-in-out infinite alternate}
 .menu-ornament-note{position:absolute;right:20px;top:1330px;writing-mode:vertical-rl;font:7px/1 var(--sans);letter-spacing:.24em;color:#987347;opacity:.45}
+@keyframes menu-branch-breathe{from{transform:rotate(-5deg)}to{transform:rotate(2deg)}}
+@keyframes menu-ring-drift{from{transform:translateY(0) rotate(-8deg)}to{transform:translateY(15px) rotate(3deg)}}
+@media(max-width:767px){.menu-botanical{width:180px;right:-90px;top:760px;opacity:.05}.menu-coffee-ring{width:360px;height:360px;left:-220px;top:160px}.menu-ornament-note{display:none}}
+@media(prefers-reduced-motion:reduce){.menu-botanical,.menu-coffee-ring{animation:none}}
