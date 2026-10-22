@@ -121,3 +121,7 @@
 
 /* Page-specific brass studies: exhibition arches, botanicals, correspondence. */
 .journal-page,.story-page,.contact-editorial{position:relative;isolation:isolate}
+.journal-page>section,.story-page>section,.contact-editorial>section{position:relative;z-index:1}
+.page-ornaments{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;color:#987347;contain:paint}
+.page-ornaments svg{position:absolute;opacity:.06;animation:page-linework-drift 30s ease-in-out infinite alternate}
+.page-ornaments-gallery .page-ornament-primary{width:480px;right:-150px;top:60px}.page-ornaments-gallery .page-ornament-secondary{width:420px;left:-240px;top:1250px;animation-delay:-12s}
