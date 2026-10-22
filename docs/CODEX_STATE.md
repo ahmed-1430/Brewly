@@ -26,4 +26,6 @@ Menu scroll imagery: featured study now follows item rows entering the viewport 
 
 Menu active-item clarity: added warm background, brass left rule, emphasized item title and an explicit In view badge to the single row matching the featured image. Browser confirmed Butter Croissant active row/badge matches featured caption. Typecheck passed.
 
-Menu art-direction refinement: removed boxed active background, side border and In view badge. Active item now uses roast-coloured display type, an enlarged italic brass index and a shared Motion reading rule; image caption uses italic display typography. Browser screenshot inspected and confirmed one active rule, matching item title and no badges. Typecheck passed.
+Menu art-direction refinement: removed boxed active background, side border and In view badge. Active item now uses roast-coloured display type, an enlarged italic brass index and a shared Motion reading rule; image caption uses italic display typography. Browser screenshot inspected and confirmed one active rule, matching item title and no badges. Typecheck passed.
+
+Menu background accents: added original decorative SVG coffee-branch and cup-ring linework in faint brass, clipped to the page behind content with pointer events disabled and aria-hidden. Slow CSS transform loops stop for reduced motion; mobile edge placement stays outside reading areas. Browser opening inspected: two vectors mounted, no document overflow. Typecheck/lint passed; CSS parses.
