@@ -127,3 +127,6 @@
 .page-ornaments-gallery .page-ornament-primary{width:480px;right:-150px;top:60px}.page-ornaments-gallery .page-ornament-secondary{width:420px;left:-240px;top:1250px;animation-delay:-12s}
 .page-ornaments-story .page-ornament-primary{width:270px;right:-110px;top:1040px}.page-ornaments-story .page-ornament-secondary{width:440px;left:-260px;top:2400px;animation-delay:-17s}
 .page-ornaments-contact .page-ornament-primary{width:550px;right:-210px;top:70px;transform:rotate(-12deg)}.page-ornaments-contact .page-ornament-secondary{width:400px;left:-270px;bottom:100px;animation-delay:-9s}
+@keyframes page-linework-drift{from{translate:0 0;rotate:-2deg}to{translate:0 12px;rotate:2deg}}
+@media(max-width:767px){.page-ornaments svg{opacity:.045}.page-ornaments-gallery .page-ornament-primary{width:310px;right:-200px;top:100px}.page-ornaments-gallery .page-ornament-secondary{width:280px;left:-220px;top:1250px}.page-ornaments-story .page-ornament-primary{width:200px;right:-135px;top:1250px}.page-ornaments-story .page-ornament-secondary{width:300px;left:-230px;top:2800px}.page-ornaments-contact .page-ornament-primary{width:350px;right:-230px;top:120px}.page-ornaments-contact .page-ornament-secondary{width:260px;left:-210px;bottom:70px}}
+@media(prefers-reduced-motion:reduce){.page-ornaments svg{animation:none}}
