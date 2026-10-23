@@ -146,3 +146,5 @@
 /* Supplied transparent coffee illustration frames the Menu opening. */
 .catalogue-opening{isolation:isolate}
 .catalogue-opening:before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:url('/images/bean-drawing.png');background-size:900px auto;background-position:center;background-repeat:repeat;opacity:.12;mask-image:linear-gradient(to bottom,#000 0%,#000 70%,transparent 100%)}
+.catalogue-page .menu-coffee-ring{display:none}
+@media(max-width:767px){.catalogue-opening:before{background-size:600px auto;opacity:.09}}
