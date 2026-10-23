@@ -16,3 +16,5 @@ Pexels license reviewed: https://www.pexels.com/license/ . Downloads and website
 | Pour-over | /images/menu/pour-over.webp | Olha Ruskykh | [Pexels source](https://www.pexels.com/photo/white-ceramic-cup-with-a-coffee-dripper-6166828/) | 1200 x 1665 | 44956 |
 | Butter Croissant | /images/menu/croissant.webp | Nadin Sh | [Pexels source](https://www.pexels.com/photo/plate-with-croissant-15937218/) | 1200 x 1800 | 96618 |
 | Chocolate & Strawberry Tart | /images/menu/chocolate-tart.webp | Vero Lova | [Pexels source](https://www.pexels.com/photo/chocolate-tart-with-strawberry-garnish-35450992/) | 1200 x 1601 | 94972 |
+
+Verification: all ten files decoded successfully, have unique paths and report WebP format. Visual contact-sheet inspection caught a third-party branded cup and an empty cold-brew serving glass; both candidate images were replaced before integration. Source JPEGs were optimized locally to WebP.
