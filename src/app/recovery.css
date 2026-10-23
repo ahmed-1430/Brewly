@@ -138,3 +138,7 @@
 @media(prefers-reduced-motion:reduce){.back-to-top{transition:none}}
 
 .menu-photo-credit{grid-column:2;font:9px/1.5 var(--sans);color:#735a45;margin-top:8px;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:767px){.menu-photo-credit{font-size:8px;margin-top:5px}}
+/* Product photographs stay fully visible rather than cropping away the dish. */
+.catalogue-photo{background:#e9dfcf}.catalogue-photo img{object-fit:contain;object-position:center!important}
+@media(max-width:767px){.catalogue-photo{height:210px}}
