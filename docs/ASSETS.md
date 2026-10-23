@@ -22,4 +22,8 @@ Signature cup illustrations are original CSS artwork, not final-product photogra
 | beans.webp | Hal Gatewood | https://unsplash.com/photos/brown-coffee-beans-ylrLIn8DpyQ | 828 x 552 | 94158 |
 | pour.webp | Di Bella Coffee | https://unsplash.com/photos/person-holding-cup-making-latte-art-D7pt_LQWLpE | 828 x 1242 | 29868 |
 
-Both source pages identify Unsplash licensing. Files were visually inspected and exported from observed browser assets. Pour imagery uses a lower hands-and-cup CSS crop to exclude an unrelated apron logo; source bytes and credit remain intact. The homepage collection now uses photography rather than CSS cup illustrations. No custom font was acquired; installed Bodoni/Didot/Georgia fallbacks are used without external requests.
+Both source pages identify Unsplash licensing. Files were visually inspected and exported from observed browser assets. Pour imagery uses a lower hands-and-cup CSS crop to exclude an unrelated apron logo; source bytes and credit remain intact. The homepage collection now uses photography rather than CSS cup illustrations. No custom font was acquired; installed Bodoni/Didot/Georgia fallbacks are used without external requests.
+
+Refined identity: public/brand/brewly-wordmark.png (1920 x 819), generated from the user-supplied logo with transparency. Original source retained. Header/footer use CSS color treatment for dark surfaces. Favicon is an original SVG B monogram with PNG and Apple-touch derivatives.
+
+Menu product imagery now has ten distinct local WebP photographs with item-level credit/source records. See MENU_PHOTOGRAPHY.md for the current table; earlier editorial-only menu mappings have been replaced. Stock photography represents corresponding product types, not verified Brewly products.
