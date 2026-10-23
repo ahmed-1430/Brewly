@@ -141,4 +141,6 @@
 @media(max-width:767px){.menu-photo-credit{font-size:8px;margin-top:5px}}
 /* Product photographs stay fully visible rather than cropping away the dish. */
 .catalogue-photo{background:#e9dfcf}.catalogue-photo img{object-fit:contain;object-position:center!important}
-@media(max-width:767px){.catalogue-photo{height:210px}}
+@media(max-width:767px){.catalogue-photo{height:210px}}
+
+/* Supplied transparent coffee illustration frames the Menu opening. */
