@@ -180,3 +180,5 @@
 /* Supplied cappuccino photograph anchors the Our Story opening. */
 .story-opening{isolation:isolate;min-height:760px;background:#17130f;color:var(--cream);display:flex;flex-direction:column;justify-content:center;padding-top:140px;padding-bottom:80px}
 .story-opening>.story-header-photo{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.story-header-photo img{object-fit:cover;object-position:center}
+.story-header-photo:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#130f0ce6 0%,#130f0c90 40%,#130f0c15 85%),linear-gradient(0deg,#130f0c65,transparent 50%)}
