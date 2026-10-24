@@ -151,3 +151,4 @@
 
 /* Local hero film keeps the original opening choreography and a still fallback. */
 .opening-film{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.75) brightness(.72);opacity:0;transition:opacity .6s}
+.opening-film[data-ready=true]{opacity:1}.opening-shade{pointer-events:none}
