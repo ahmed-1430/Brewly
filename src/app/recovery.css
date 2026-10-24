@@ -159,3 +159,4 @@
 
 /* Supplied coffee photograph gives the visual journal a cinematic opening. */
 .journal-opening{isolation:isolate;min-height:720px;padding-top:95px;padding-bottom:65px;background:#17130f;color:var(--cream);display:flex;flex-direction:column;justify-content:center}
+.journal-opening>.journal-header-photo{position:absolute;inset:0;z-index:-1;overflow:hidden}
