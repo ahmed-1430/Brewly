@@ -26,4 +26,6 @@ Both source pages identify Unsplash licensing. Files were visually inspected and
 
 Refined identity: public/brand/brewly-wordmark.png (1920 x 819), generated from the user-supplied logo with transparency. Original source retained. Header/footer use CSS color treatment for dark surfaces. Favicon is an original SVG B monogram with PNG and Apple-touch derivatives.
 
-Menu product imagery now has ten distinct local WebP photographs with item-level credit/source records. See MENU_PHOTOGRAPHY.md for the current table; earlier editorial-only menu mappings have been replaced. Stock photography represents corresponding product types, not verified Brewly products.
+Menu product imagery now has ten distinct local WebP photographs with item-level credit/source records. See MENU_PHOTOGRAPHY.md for the current table; earlier editorial-only menu mappings have been replaced. Stock photography represents corresponding product types, not verified Brewly products.
+
+Home hero video: user-supplied public/video/coffee-bean.mp4, 9,190,154 bytes, browser metadata 1920 x 1080 / 10 seconds. Original file retained. Existing coffee.jpg supplies poster/fallback; muted inline loop includes pause/play and reduced-motion opt-out. No external source/license is asserted for user-supplied footage.
