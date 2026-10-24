@@ -160,3 +160,5 @@
 /* Supplied coffee photograph gives the visual journal a cinematic opening. */
 .journal-opening{isolation:isolate;min-height:720px;padding-top:95px;padding-bottom:65px;background:#17130f;color:var(--cream);display:flex;flex-direction:column;justify-content:center}
 .journal-opening>.journal-header-photo{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.journal-header-photo img{object-fit:cover;object-position:center}
+.journal-header-photo:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#130f0cee 0%,#130f0c9c 37%,#130f0c10 78%),linear-gradient(0deg,#130f0c90,transparent 45%)}
