@@ -174,4 +174,8 @@
 .catalogue-opening,.journal-opening,.story-opening,.contact-editorial-opening{padding-top:130px}
 @media(max-width:767px){.catalogue-opening,.journal-opening,.story-opening,.contact-editorial-opening{padding-top:125px}}
 
-.site-header .mobile-dialog .brand-art .official-logo{filter:none!important}
+.site-header .mobile-dialog .brand-art .official-logo{filter:none!important}
+
+
+/* Supplied cappuccino photograph anchors the Our Story opening. */
+.story-opening{isolation:isolate;min-height:760px;background:#17130f;color:var(--cream);display:flex;flex-direction:column;justify-content:center;padding-top:140px;padding-bottom:80px}
