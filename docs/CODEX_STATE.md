@@ -44,4 +44,10 @@ Menu header background: integrated supplied public/images/bean-drawing.png (actu
 
 Homepage hero film: integrated supplied public/video/coffee-bean.mp4 (9,190,154 bytes), muted looping inline playback with existing GSAP reveal. Added accessible pause/play control, warm readability overlay, image/poster fallback, reduced-motion opt-out (video not mounted), viewport/tab-visibility pausing and cleanup. Browser decoded 1920x1080, 10-second video at readyState 4; autoplay, pause and resume confirmed. Desktop reviewed at 1440px with no document overflow. Typecheck/lint passed. Original video bytes retained.
 
-Gallery header photograph: integrated supplied public/images/hot-coffee.jpg (90,590 bytes) as a full-width dark photographic opening. Added warm cream/brass typography, left readability gradient and responsive crop, preserving six-frame gallery contents. Typecheck/lint passed; CSS parses. Browser preview attempt timed out, so final live visual review remains pending.
+Gallery header photograph: integrated supplied public/images/hot-coffee.jpg (90,590 bytes) as a full-width dark photographic opening. Added warm cream/brass typography, left readability gradient and responsive crop, preserving six-frame gallery contents. Typecheck/lint passed; CSS parses. Browser preview attempt timed out, so final live visual review remains pending.
+
+Navbar consistency: removed the homepage-only cinematic-header variant. Home now uses the exact shared cream navigation, dark logo/links, spacing, CTA and mobile menu styling used on the other four pages. Only the active link differs by route. Typecheck passed.
+
+Correction: restored the approved homepage transparent cinematic navbar. All routes now share cinematic-header for cream logo/links, CTA and mobile toggle styling; non-home routes use a dark roast backing in normal flow to keep the same light navigation legible above cream page content. Home retains its original overlay placement.
+
+Transparent navigation correction: removed dark backing on secondary pages and positioned navigation over each opening. Cream pages use dark foreground; Gallery retains light foreground over its dark photograph. Added opening top spacing so headings clear the overlay; landing navbar unchanged. CSS parses.
