@@ -182,3 +182,5 @@
 .story-opening>.story-header-photo{position:absolute;inset:0;z-index:-1;overflow:hidden}
 .story-header-photo img{object-fit:cover;object-position:center}
 .story-header-photo:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#130f0ce6 0%,#130f0c90 40%,#130f0c15 85%),linear-gradient(0deg,#130f0c65,transparent 50%)}
+.story-opening h1{font-size:clamp(65px,7.3vw,118px);max-width:920px}.story-opening h1 em{color:#dbc09a;margin-left:0}.story-opening-bottom{margin:40px 0 0;display:block}.story-opening-bottom p{color:#e1d4c2}
+@media(max-width:767px){.story-opening{min-height:700px;padding-top:135px;padding-bottom:65px;justify-content:flex-start}.story-header-photo img{object-position:62% center}.story-header-photo:after{background:linear-gradient(90deg,#130f0ce0,#130f0c55),linear-gradient(0deg,#130f0c80,transparent)}.story-opening h1{font-size:clamp(52px,10.5vw,80px)}.story-opening-bottom{margin-top:auto;max-width:280px}}
