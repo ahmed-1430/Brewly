@@ -172,3 +172,6 @@
 /* The Gallery photo header needs the light transparent navigation treatment. */
 .site-header.cinematic-header:has(:is(a[href='/gallery'],a[href='/about'])[aria-current='page']){color:var(--cream);border-bottom-color:#f3ecdf30}.site-header.cinematic-header:has(:is(a[href='/gallery'],a[href='/about'])[aria-current='page']) .brand-art .official-logo{filter:brightness(0) saturate(100%) invert(93%) sepia(12%) saturate(360%) hue-rotate(348deg) brightness(102%) contrast(92%)}.site-header.cinematic-header:has(:is(a[href='/gallery'],a[href='/about'])[aria-current='page']) .header-cta{border-color:#f3ecdf55}.site-header.cinematic-header:has(:is(a[href='/gallery'],a[href='/about'])[aria-current='page']) .desktop-nav a:hover,.site-header.cinematic-header:has(:is(a[href='/gallery'],a[href='/about'])[aria-current='page']) .desktop-nav a[aria-current=page]{background:#f3ecdf15}
 .catalogue-opening,.journal-opening,.story-opening,.contact-editorial-opening{padding-top:130px}
+@media(max-width:767px){.catalogue-opening,.journal-opening,.story-opening,.contact-editorial-opening{padding-top:125px}}
+
+.site-header .mobile-dialog .brand-art .official-logo{filter:none!important}
