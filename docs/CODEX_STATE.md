@@ -50,4 +50,6 @@ Navbar consistency: removed the homepage-only cinematic-header variant. Home now
 
 Correction: restored the approved homepage transparent cinematic navbar. All routes now share cinematic-header for cream logo/links, CTA and mobile toggle styling; non-home routes use a dark roast backing in normal flow to keep the same light navigation legible above cream page content. Home retains its original overlay placement.
 
-Transparent navigation correction: removed dark backing on secondary pages and positioned navigation over each opening. Cream pages use dark foreground; Gallery retains light foreground over its dark photograph. Added opening top spacing so headings clear the overlay; landing navbar unchanged. CSS parses.
+Transparent navigation correction: removed dark backing on secondary pages and positioned navigation over each opening. Cream pages use dark foreground; Gallery retains light foreground over its dark photograph. Added opening top spacing so headings clear the overlay; landing navbar unchanged. CSS parses.
+
+Content edit across all five pages: removed repeated decorative slogans, edition labels and duplicate footer/mobile-menu copy; shortened home narrative and About paragraphs; reduced Menu/Gallery introduction text; consolidated Contact's repeated pending-business details into one short notice. Preserved headings, actionable links, menu descriptions, source credits, sample-menu disclosure, form-delivery status and privacy text. Typecheck/lint passed for the copy changes; final decorative text removals use existing valid markup.
