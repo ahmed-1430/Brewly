@@ -188,4 +188,7 @@
 /* The supplied bean pattern also frames the Contact opening. */
 .contact-editorial-opening{isolation:isolate}
 .contact-editorial-opening:before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:url('/images/bean-drawing.png');background-size:900px auto;background-position:center;background-repeat:repeat;opacity:.12;mask-image:linear-gradient(to bottom,#000 0%,#000 70%,transparent 100%)}
-@media(max-width:767px){.contact-editorial-opening:before{background-size:600px auto;opacity:.09}}
+@media(max-width:767px){.contact-editorial-opening:before{background-size:600px auto;opacity:.09}}
+
+/* A generous typographic sign-off with an oversized brand signature. */
+.site-footer.footer-editorial{position:relative;isolation:isolate;overflow:hidden;background:#24170f;color:#f3ecdf;padding:85px 7vw 26px}
