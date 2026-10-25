@@ -192,3 +192,4 @@
 
 /* A generous typographic sign-off with an oversized brand signature. */
 .site-footer.footer-editorial{position:relative;isolation:isolate;overflow:hidden;background:#24170f;color:#f3ecdf;padding:85px 7vw 26px}
+.footer-editorial:before{content:'';position:absolute;inset:0;z-index:-1;background:url('/images/bean-drawing.png') center/900px auto;opacity:.045;pointer-events:none;mask-image:linear-gradient(100deg,transparent 15%,#000 100%)}
