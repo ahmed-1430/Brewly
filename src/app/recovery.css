@@ -209,4 +209,7 @@
 .creation-text-measure{grid-area:1/1;visibility:hidden;pointer-events:none;min-width:0}
 .creation-text-active{position:absolute;inset:0 auto auto 0;width:100%;min-width:0}
 .creation-copy .creation-description{font-size:13px;color:#6f5846;line-height:1.9;min-height:0;max-width:none}
-@media(max-width:767px){.creation-copy .creation-description{max-width:340px}}
+@media(max-width:767px){.creation-copy .creation-description{max-width:340px}}
+
+/* Supplied transparent cup balances the footer invitation. */
+.footer-cup{flex:0 0 auto;width:clamp(150px,18vw,240px);margin-right:3vw;transform:rotate(-8deg);opacity:.8;pointer-events:none}
