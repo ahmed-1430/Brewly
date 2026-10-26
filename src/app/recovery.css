@@ -206,3 +206,5 @@
 
 /* Reserve the tallest slide's natural text height at every viewport width. */
 .creation-text-stage{position:relative;display:grid;min-width:0}
+.creation-text-measure{grid-area:1/1;visibility:hidden;pointer-events:none;min-width:0}
+.creation-text-active{position:absolute;inset:0 auto auto 0;width:100%;min-width:0}
