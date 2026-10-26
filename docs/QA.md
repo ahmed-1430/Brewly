@@ -16,3 +16,20 @@
 ## Build limitation
 
 One complete Webpack production build passed earlier. Repeat final-source builds compile and pass TypeScript, then intermittently fail with EPERM while creating generated .segments directories. Failures moved between routes. Fresh output and one-worker prerendering did not resolve it; ineffective worker settings were reverted. Turbopack also failed to start its CSS worker, so builds use Webpack. Final build acceptance remains pending in the user's terminal or CI.
+
+## Unverified and launch setup
+
+- Lighthouse/axe/Core Web Vitals scores were not measured.
+- Reduced-motion branches exist in CSS/Motion/GSAP; forced reduced-motion, JS-disabled navigation and physical touch-device tests remain pending. Browser tooling lacks media emulation.
+- Shell HTTP/API smoke tests were blocked by EACCES on loopback. Browser-safe contact state and pure request parsing were tested; live provider delivery was not.
+- Configure real domain, delivery sender/recipient/provider, durable rate limiting and bot protection before public use.
+- Confirm business details, menu, allergens and social links.
+- Git writes remain blocked: zero commits, no remote/push. User instructed us to skip the Git blocker.
+
+## Creative recovery verification
+
+The replacement design was checked on all five routes at actual viewport widths 1440, 768 and 390px: one H1 per route, no detected document or heading overflow. Homepage hero, mobile/tablet natural ritual chapters, desktop pin, product carousel and atmospheric scenes were visually inspected. Menu pastry filtering, six-image gallery, close control, client navigation cleanup and mobile Escape/focus restoration were exercised.
+
+Desktop chapter crossfades could freeze overlapping text while scrubbing; atomic visibility changes now keep a single chapter readable. Explicit GSAP matchMedia/context cleanup leaves zero pin spacers on About after leaving Home. The art-directed pour crop initially escaped its lightbox; overflow containment and close-button stacking corrected it.
+
+Typecheck and lint passed; 21 isolated contact tests passed. Latest production build failed Windows EPERM creating .next-production/server/app/about. Earlier successful builds do not certify the recovery source. Browser logs retain historical CSS parse errors from a corrected edit; no claim of a clean historical log is made. Reduced-motion behavior is implemented and source-reviewed, but forced media emulation was unavailable. No physical-touch, no-JS, Lighthouse, axe or live-delivery acceptance is claimed.
