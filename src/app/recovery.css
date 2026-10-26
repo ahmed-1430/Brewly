@@ -219,3 +219,4 @@
 
 /* Give tall letterforms room inside the animated hero masks. */
 .opening-title .mask-line{padding-top:.22em;padding-bottom:.2em;margin-top:-.22em;margin-bottom:-.2em}
+.opening-title .opening-italic{padding-top:.25em;margin-top:calc(10px - .25em)}
