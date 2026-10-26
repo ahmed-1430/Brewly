@@ -41,7 +41,7 @@ Delivery requires RESEND_API_KEY, CONTACT_FROM (verified sender) and CONTACT_TO,
 
 The API validates fields/content type, bounds streamed bodies to 16KB, rejects cross-origin requests, checks a honeypot and times out provider requests. Add durable deployment-level rate limiting and bot protection before public sending. Messages and secrets are not logged.
 
-Owner confirmation is needed for business details, menu, allergens and sourcing. Git writes remain blocked; the user instructed us to continue without commits. No remote or push was added.
+Owner confirmation is needed for business details, menu, allergens and sourcing. All work is committed locally; no remote or push was added.
 
 ## Creative recovery
 

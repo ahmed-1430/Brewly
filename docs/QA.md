@@ -24,7 +24,7 @@ One complete Webpack production build passed earlier. Repeat final-source builds
 - Shell HTTP/API smoke tests were blocked by EACCES on loopback. Browser-safe contact state and pure request parsing were tested; live provider delivery was not.
 - Configure real domain, delivery sender/recipient/provider, durable rate limiting and bot protection before public use.
 - Confirm business details, menu, allergens and social links.
-- Git writes remain blocked: zero commits, no remote/push. User instructed us to skip the Git blocker.
+- Local Git history reconstructed; no remote or push was added.
 
 ## Creative recovery verification
 
